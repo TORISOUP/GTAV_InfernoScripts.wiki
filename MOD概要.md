@@ -5,6 +5,10 @@
 * Lua.asiを導入していると本MODが上手く動作しないとの報告があります。他MODとの干渉についてはサポートしません。
 * **本スクリプトを利用して動画を作成し、ニコニコ動画に投稿する場合は[【 GTAV 】インフェルノモードプレイ 1](http://www.nicovideo.jp/watch/sm26265185)をコンテンツツリーの親として登録してください**
 
+##ダウンロード
+
+[Release](https://github.com/TORISOUP/GTAV_InfernoScripts/releases)からどうぞ
+
 ##導入方法
 
 1. [ScriptHool V .NET](http://gtaforums.com/topic/789907-vrel-community-script-hook-v-net/)をGTAVに導入してください。
