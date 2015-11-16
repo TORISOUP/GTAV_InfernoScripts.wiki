@@ -3,12 +3,13 @@
 * 本MODを使用したことによって生じた一切の損害に対して本MOD製作者は一切の責任を負いません。
 * 本MODはベータ版です。ゲームが強制終了する等の不具合が残っている可能性があります。
 * Lua.asiを導入していると本MODが上手く動作しないとの報告があります。他MODとの干渉についてはサポートしません。
+* **InfernoMODを使用した動画をニコニコ動画に投稿する場合は、[GTAVインフェルノMODロゴ](http://seiga.nicovideo.jp/seiga/im5344378)をコンテンツツリーの親として登録してください**
 
 ##ダウンロード
 
-[Release](https://github.com/TORISOUP/GTAV_InfernoScripts/releases)からどうぞ
+**上記の利用上の注意をよく読んだ上でダウンロードしてください**  
+[ダウンロード](https://github.com/TORISOUP/GTAV_InfernoScripts/releases)
 
-**本スクリプトを利用して動画を作成し、ニコニコ動画に投稿する場合は[GTAVインフェルノMODロゴ](http://seiga.nicovideo.jp/seiga/im5344378)をコンテンツツリーの親として登録してください**
 
 ##導入方法
 
