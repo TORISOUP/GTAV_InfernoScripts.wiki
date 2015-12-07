@@ -16,6 +16,20 @@
 1. [ScriptHool V .NET](http://gtaforums.com/topic/789907-vrel-community-script-hook-v-net/)をGTAVに導入してください。
 2. 本MODをDL後、zipファイルを解凍し同梱のscriptsディレクトリをそのままGTAV.exeと同じディレクトリにコピーしてください。
 
+##MODが動かない場合
+
+ScriptHookV、ScriptHookV .NETの導入に失敗している or バージョンが古い場合がほとんどです。
+これらが正しく導入されているか確認してください。
+
+それでも動かない場合は作者にログファイルを送ってもらえると調査がしやすいです。
+GTAV.extと同じディレクトリに以下のログファイルが出力されるかと思うので、これらをまとめて作者に送ってください
+
+* ScriptHookV.log
+* ScriptHookVDotNet-(日付).log
+* InfernoScript.log
+
+(これらログファイルがそもそも生成されていない場合は、ScriptHookV/ScriptHookV.NETの導入に失敗してる可能性が高いです）
+
 ##起動方法
 
 一部機能を除き、MODは特定のコマンドを入力することで動作を開始します。  
