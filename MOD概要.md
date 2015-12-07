@@ -16,6 +16,8 @@
 1. [ScriptHool V .NET](http://gtaforums.com/topic/789907-vrel-community-script-hook-v-net/)をGTAVに導入してください。
 2. 本MODをDL後、zipファイルを解凍し同梱のscriptsディレクトリをそのままGTAV.exeと同じディレクトリにコピーしてください。
 
+`\Grand Theft Auto V\Scripts\Inferno.dll` みたいなディレクトリ構成が正しいです
+
 ##MODが動かない場合
 
 ScriptHookV、ScriptHookV .NETの導入に失敗している or バージョンが古い場合がほとんどです。
