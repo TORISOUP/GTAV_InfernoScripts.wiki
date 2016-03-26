@@ -1,1 +1,2 @@
-Welcome to the GTAV_InfernoScripts wiki!
+質問等がある場合はとりすーぷまで
+@toRisouP
