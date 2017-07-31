@@ -14,7 +14,7 @@
 ##導入方法
 
 1. [Script Hook V .NET](https://www.gta5-mods.com/tools/scripthookv-net)をGTAVに導入してください。
-2. 本MODをDL後、zipファイルを解凍し同梱のscriptsディレクトリをそのままGTAV.exeと同じディレクトリにコピーしてください。
+2. 本MODをDL後、zipファイルを解凍し同梱のscriptsディレクトリをそのままGTA5.exeと同じディレクトリにコピーしてください。
 
 `\Grand Theft Auto V\Scripts\Inferno.dll` みたいなディレクトリ構成が正しいです
 
@@ -24,7 +24,7 @@ ScriptHookV、Script Hook V .NETの導入に失敗している or バージョ�
 これらが正しく導入されているか確認してください。
 
 それでも動かない場合は作者にログファイルを送ってもらえると調査がしやすいです。
-GTAV.exeと同じディレクトリに以下のログファイルが出力されるかと思うので、これらをまとめて作者に送ってください
+GTA5.exeと同じディレクトリに以下のログファイルが出力されるかと思うので、これらをまとめて作者に送ってください
 
 * ScriptHookV.log
 * ScriptHookVDotNet-(日付).log
