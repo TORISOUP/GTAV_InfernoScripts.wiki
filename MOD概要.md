@@ -13,7 +13,7 @@
 
 ## 導入方法
 
-1. [Script Hook V .NET](https://www.gta5-mods.com/tools/scripthookv-net)をGTAVに導入してください。
+1. [Script Hook V .NET nightly](https://github.com/scripthookvdotnet/scripthookvdotnet-nightly/releases)をGTAVに導入してください。
 2. 本MODをDL後、zipファイルを解凍し同梱のscriptsディレクトリをそのままGTA5.exeと同じディレクトリにコピーしてください。
 
 `\Grand Theft Auto V\Scripts\Inferno.dll` みたいなディレクトリ構成が正しいです
@@ -34,10 +34,11 @@ GTA5.exeと同じディレクトリに以下のログファイルが出力され
 
 ## 起動方法
 
-一部機能を除き、MODは特定のコマンドを入力することで動作を開始します。  
-コマンドはゲームプレイ中（プレイヤが操作可能な状態の時）に直接キーボードを叩いて入力してください。
+デフォルトの設定では「F5」キーを入力することで操作メニューが開きます。
 
-また、(カオスモードを除く)すべてのMODをONにしたい場合は `allon` と入力してください。
+各MODにはショートカットキーが登録されており、ゲーム中に直接キーボード入力することでON/OFFを切り替えることができます。
+また「allon」と入力した場合は設定したすべてのMODを一斉にONにすることができます。
+（一斉にOFFにする場合は`Insert`キーでMODをリロードしてください）
 
 ## MODの機能一覧
 
