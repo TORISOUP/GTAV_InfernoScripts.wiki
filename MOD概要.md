@@ -10,6 +10,10 @@
 **上記の利用上の注意をよく読んだ上でダウンロードしてください**  
 [ダウンロード](https://github.com/TORISOUP/GTAV_InfernoScripts/releases)
 
+各バージョンの下の方にある`Assets`からzipファイルとしてダウンロードできます。
+
+![image](https://github.com/user-attachments/assets/ead7eaef-8604-40e8-a165-9ab068bb3d1f)
+
 
 ## 導入方法
 
