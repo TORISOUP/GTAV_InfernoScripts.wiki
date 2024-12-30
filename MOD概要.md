@@ -22,6 +22,30 @@
 
 `\Grand Theft Auto V\Scripts\Inferno.dll` みたいなディレクトリ構成が正しいです
 
+## 使い方
+
+### メニュー
+
+デフォルトの設定では「**F5**」キーを入力することで操作メニューが開きます。キーボードのカーソルキーで操作、Enterで決定、バックスペースで戻るです。
+
+このメニューより各種機能の起動や設定の変更ができます。
+
+![image](https://github.com/user-attachments/assets/33919360-6e89-4211-8e9e-8e541655407b)
+![image](https://github.com/user-attachments/assets/ea5f39e7-512c-46ed-b3b9-74585fa2ac68)
+
+
+### ショートカットコマンド
+
+各MODにはショートカットキーが登録されており、ゲーム中に直接キーボード入力することでON/OFFを切り替えることができます。
+また「allon」と入力した場合は設定したすべてのMODを一斉にONにすることができます。
+
+### MODをOFFにする場合
+
+OFFにする場合はSciprtHookVDotNet側でスクリプトのリロードを実行してください。
+事前に`ScriptHookVDotNet.ini`で設定しておく必要があります。詳しくは[SciprtHookVDotNetのwiki](https://github.com/scripthookvdotnet/scripthookvdotnet/wiki/User-Guides#configs)を参照して下さい。
+
+
+
 ## MODが動かない場合
 
 ScriptHookV、Script Hook V .NETの導入に失敗している or バージョンが古い場合がほとんどです。
@@ -35,13 +59,5 @@ GTA5.exeと同じディレクトリに以下のログファイルが出力され
 * InfernoScript.log
 
 (これらログファイルがそもそも生成されていない場合は、ScriptHookV/Script Hook V.NETの導入に失敗してる可能性が高いです）
-
-## 起動方法
-
-デフォルトの設定では「**F5**」キーを入力することで操作メニューが開きます。
-
-各MODにはショートカットキーが登録されており、ゲーム中に直接キーボード入力することでON/OFFを切り替えることができます。
-また「allon」と入力した場合は設定したすべてのMODを一斉にONにすることができます。
-（一斉にOFFにする場合はSciprtHookVDotNet側でスクリプトのリロードを実行してください。事前に`ScriptHookVDotNet.ini`で設定しておく必要があります。詳しくは[SciprtHookVDotNetのwiki](https://github.com/scripthookvdotnet/scripthookvdotnet/wiki/User-Guides#configs)を参照して下さい）
 
 
