@@ -24,14 +24,14 @@ Sometimes this might break missions if a key NPC is affected. If that happens, e
 Hold "Run" and "Jump" at the same time.  
 Your character will float upward like there's low gravity.
 
-### Auto Heal & Armor
+### Full recovery
 
 **Command: `armor`**
 
 Fully restores your health and armor when you respawn or start a mission.  
 Also maxes out your skill meter.
 
-### Passive Healing
+### Auto-recovery
 
 **Command: `autoheal`**
 
@@ -65,7 +65,7 @@ When your health gets low, the screen will flash red to warn you.
 
 Grants temporary invincibility.
 
-### Nitro Boost
+### Rocket acceleration
 
 Boosts your vehicle with crazy speed. There's a cooldown after use.
 
@@ -85,33 +85,33 @@ Keyboard:
 
 ## Civilians & Vehicles
 
-### Civilian Nitro
+### Rocket acceleration (Around vehicles)
 
 **Command: `cnitro`**
 
 Civilians driving nearby cars will suddenly speed up like maniacs.
 
-### Reckless Driving
+### Rash driving
 
 **Command: `runaway`**
 
 Civilians drive wildly and unpredictably.  
 Sometimes other mods override this, so it might not be obvious when it's active.
 
-### Car Hijacking Civilians
+### Citizen vehicle robbery
 
 **Command: `robber`**
 
 Civilians will try to hijack nearby cars.  
 Again, other features might override this.
 
-### Car Bombs
+### Vehicle bombing
 
 **Command: `vbomb`**
 
 Nearby vehicles will suddenly catch fire and eventually explode.
 
-### Parachuting Militia
+### Airborne citizen force
 
 **Command: `carmy`**
 
@@ -166,7 +166,7 @@ Civilians pilot helicopters and harass the player with attacks.
 Meteors (RPGs) rain down around the player.  
 Sometimes it’s just fireworks. You’ll see a warning before each impact.
 
-### Speed Max
+### Maximum vehicle speed
 
 **Command: `snax`**
 
@@ -186,12 +186,12 @@ Modes:
 
 ## Others
 
-### Death Sound Effect
+### Death sound effect
 
 Play a sound when you die.  
 Drop `.wav` files into `scripts/Pichun` and one will be picked at random.
 
-### Cause of Death Display
+### Cause of death
 
 Shows what killed you when you die.
 
@@ -210,11 +210,11 @@ Shows a health bar for your current vehicle:
 
 Kills the player instantly. Useful if you're stuck or softlocked.
 
-### Ragdoll
+### Players ragdoll
 
 Hold "Stealth" + "Jump" to go limp like a ragdoll.
 
-### Trevor Skill BGM
+### Trevor Music
 
 **Command: `sbgm`**
 
