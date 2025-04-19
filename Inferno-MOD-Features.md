@@ -233,6 +233,8 @@ Also includes a force-clear option.
 
 Pure chaos. Anything can happen.
 
+Check here for details: https://github.com/TORISOUP/GTAV_InfernoScripts/wiki/Parupunte-Effect-List
+
 ---
 
 ## ISONO Mode
