@@ -130,6 +130,11 @@ To play sound effects during this, place the following `.wav` files in `scripts/
 - `ped.wav`
 - `move.wav`
 
+
+### Force Ride
+
+While in a vehicle, honk the horn three times in quick succession to force nearby pedestrians into your car. Occasionally, they may even try to take the driver’s seat.
+
 ---
 
 ## World Features
@@ -226,6 +231,12 @@ Plays a random `.wav` from `scripts/SpecialAbilityBgm` during Trevor’s skill a
 
 Suppresses low-level wanted stars (default: level 1).  
 Also includes a force-clear option.
+
+### Chaotic Cutscene
+
+Command: `ccutscene`
+
+During cutscenes, this feature makes the behavior of nearby pedestrians completely chaotic. It carries a risk of crashing, so it is disabled by default.
 
 ---
 
