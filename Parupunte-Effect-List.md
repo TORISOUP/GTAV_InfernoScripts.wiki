@@ -182,3 +182,7 @@ All nearby cars catch fire at once.
 Solomon drops from the sky and explodes massively on impact, flinging everything around.
 
 Inspired by: https://www.youtube.com/watch?v=cREASMIkkzI
+
+### EveryoneFart / みんなおなら
+
+The effect of “Fart” affects everyone.
